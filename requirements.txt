@@ -1,0 +1,15 @@
+django>=4.2,<5.2
+djangorestframework>=3.15
+djangorestframework-simplejwt>=5.3
+drf-yasg>=1.21
+django-cors-headers>=4.3
+psycopg[binary]>=3.1
+gunicorn>=22
+daphne>=4.1
+channels>=4.3
+channels-redis>=4.1
+django-allauth>=65
+dj-rest-auth>=5.0
+faker>=24
+pillow>=10.3
+requests>=2.28

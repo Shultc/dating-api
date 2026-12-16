@@ -1,0 +1,14 @@
+.venv
+.env
+.git
+__pycache__
+*.pyc
+media
+pgdata
+deps
+*.md
+docker-compose.yml
+Dockerfile
+.dockerignore
+fix_channels.ps1
+fix_channels.log
